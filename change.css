@@ -1,0 +1,117 @@
+body{
+    background-color: rgb(26, 0, 175);
+    font-family: "spicy-taquito", sans-serif;
+    text-align: center;
+
+}
+
+#img{
+    height: 40px;
+    width: 40px;
+    margin-top: 15px;
+    margin-right: 10px;
+    margin-left: 20px;
+}
+
+.pannier{
+    width: 130px;
+    height: 130px;
+}
+
+#c{
+    display: flex;
+    justify-content: center;
+}
+#c1{
+    background-color: rgb(107, 87, 223);
+    width: 700px;
+    height: 808px;
+    border-radius: 20px 20px 20px;
+    margin: 20px;
+    font-family: spicy taquito;
+}
+
+#c2{
+    display: flex;
+    text-align: left;
+    border-bottom: 1px solid rgb(145, 133, 216);
+}
+
+.button{
+    background-color: hsl(249, 68%, 61%);
+    border: none;
+}
+
+.button:hover{
+    background-color: hsl(249, 68%, 71%);
+
+}
+
+.button:active{
+    background-color: hsl(249, 68%, 81%);
+
+}
+
+#r1{
+    display: flex;
+    justify-content: center;
+}
+
+#r2{
+    display: flex;
+    justify-content: center;
+    padding-left: 40px;
+    padding-right: 40px;
+    height: 40px;
+}
+
+#basket1{
+    margin-right: 12px;
+}
+
+#basket3{
+    margin-left: 12px;
+}
+
+
+.input{
+    background-color: hsl(249, 68%, 71%);
+    border: none;
+    outline: none;
+    width: 500px;
+    padding: 10px;
+    color: hsl(249, 68%, 91%);
+    border-radius: 10px 10px 10px 10px;
+    font-size: 16px;
+    font-family: spicy taquito;
+    
+}
+
+.activity{
+    margin-top: 20px;
+}
+
+.input::placeholder{
+    color: hsl(249, 68%, 94%);
+    font-family: spicy taquito;
+}
+
+#add{
+    border: none;
+    background-color: rgb(26, 0, 175);
+    color: rgb(107, 87, 223);
+    border-radius: 10px 10px 10px 10px;
+    margin-top: 20px;
+    width: 100px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: spicy taquito;
+}
+
+#add:hover{
+    background-color: hsl(248, 87%, 31%);   
+}
+#add:active{
+    background-color: hsl(248, 87%, 41%);   
+}

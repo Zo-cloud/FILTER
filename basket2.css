@@ -1,0 +1,35 @@
+body{
+    background-color: hsl(249, 100%, 34%);
+    font-family: "spicy-taquito", sans-serif;
+    text-align: center;
+
+}
+
+#img{
+    height: 40px;
+    width: 40px;
+    margin-top: 11px;
+    margin-right: 10px;
+    margin-left: 20px;
+}
+
+#c{
+    display: flex;
+    justify-content: center;
+}
+#c1{
+    background-color: rgb(107, 87, 223);
+    width: 700px;
+    height: 500px;
+    border-radius: 20px 20px 20px;
+    margin: 20px;
+}
+
+#c2{
+    display: flex;
+    text-align: left;
+    border-bottom: 1px solid rgb(145, 133, 216);
+    font-family: spicy taquito;
+}
+
+
